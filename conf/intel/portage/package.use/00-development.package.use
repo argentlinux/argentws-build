@@ -38,10 +38,10 @@ net-nds/rpcbind warmstarts
 >=dev-util/astyle-3.1-r2 java
 
 # RPM new USE flag
-app-arch/rpm PYTHON_SINGLE_TARGET: python2_7 -python3_5 -python3_6
+app-arch/rpm lzma
 
 # asciidoc new USE flag
-app-text/asciidoc PYTHON_SINGLE_TARGET: python2_7
+app-text/asciidoc
 
 # RUBY specific
 =dev-ruby/hiera-3.4.3 ruby_targets_ruby25
