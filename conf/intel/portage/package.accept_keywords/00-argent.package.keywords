@@ -20,7 +20,6 @@ net-im/whatsapp-desktop-bin ~amd64
 
 # DEVELOPMENT && TOOLS
 app-containers/waydroid ~amd64
-=app-crypt/rpm-sequoia-1.10.2 ~amd64
 <=app-editors/neovim-0.13 ~amd64
 app-emulation/vmware-modules::argent-ws ~amd64
 app-emulation/vmware-workstation::argent-ws ~amd64

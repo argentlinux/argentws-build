@@ -38,7 +38,7 @@ net-nds/rpcbind warmstarts
 >=dev-util/astyle-3.1-r2 java
 
 # RPM new USE flag
-app-arch/rpm lzma
+app-arch/rpm lzma -sequoia
 
 # asciidoc new USE flag
 app-text/asciidoc
