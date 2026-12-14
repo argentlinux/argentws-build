@@ -79,7 +79,7 @@ games-util/ProtonUp-Qt::guru ~amd64
 games-util/steam-launcher::argent-ws ~amd64
 games-util/steam-launcher::gentoo ~amd64
 gui-wm/gamescope ~amd64
-=media-libs/libdisplay-info-0.4* ~amd64
+<media-libs/libdisplay-info-0.5 ~amd64
 =dev-libs/weston-16.0.2 ~amd64
 <media-sound/lmms-2 ~amd64
 media-libs/vkroots ~amd64
