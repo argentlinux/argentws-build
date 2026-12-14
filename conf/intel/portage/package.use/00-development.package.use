@@ -12,6 +12,7 @@ net-analyzer/nmap zenmap
 net-dns/bind geoip gssapi
 sys-devel/gcc go gcj graphite hardened jit
 sys-devel/base-gcc go gcj graphite hardened jit
+>=app-misc/mime-types-2.1.54 nginx
 
 #python 3.5 directive
 >=app-editors/vim-7 python_targets_python3_5 -python_targets_python3_4
