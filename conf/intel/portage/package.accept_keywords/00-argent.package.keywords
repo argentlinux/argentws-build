@@ -96,6 +96,7 @@ media-gfx/krita ~amd64
 
 # SYS LIBS
 <=sys-libs/snapd-glib-1.68
+=sci-libs/libqalculate-5.12.0 ~amd64
 
 # MULTIMEDIA
 www-apps/jellyfin ~amd64
